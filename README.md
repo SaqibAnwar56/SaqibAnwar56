@@ -169,6 +169,77 @@ The project focuses on making queue handling more organized, reducing manual wor
 
 ---
 
+## 🌌 ClearSky — Live Weather Forecast
+
+A modern **real-time weather application** built to turn weather data into a beautiful and immersive experience.
+
+ClearSky combines live weather information, real city photography, local timezone clocks, forecasts, air quality, interactive maps, charts, and smart location detection in a responsive glassmorphism interface.
+
+### ✨ Features
+
+* 📍 Automatic current location detection
+* 🔎 Smart city & country search
+* 🏛️ Country → capital weather search
+* 🌡️ Current temperature & feels-like temperature
+* 🌬️ Wind speed, gusts & direction
+* 💧 Humidity & dew point
+* ☁️ Cloud cover & visibility
+* ☀️ UV index & air quality
+* 🌅 Sunrise / sunset information
+* 🌙 Moon phase
+* 🕐 Real local timezone clock
+* 🏙️ Real city photo backgrounds
+* 📊 Hourly temperature chart
+* 📈 7-day weather trend
+* 🗺️ Interactive Leaflet map
+* ⭐ Favorite & recent cities
+* 🌬️ km/h ↔ mph toggle
+* 🖼️ Downloadable weather card
+* 🖨️ Print-friendly forecast
+* 🎙️ Voice search
+* 🌓 Dark / Light theme
+* 📱 Fully responsive
+* 📲 PWA support
+* 📴 Offline app-shell support
+* ⚡ Graceful API error handling
+
+### 🛠️ Built With
+
+**HTML5 • CSS3 • Vanilla JavaScript • Open-Meteo API • Chart.js • Leaflet • OpenStreetMap • Wikipedia API • BigDataCloud API • PWA**
+
+🔗 **[View Repository](https://github.com/SaqibAnwar56/ClearSky)**
+🌐 **[Visit Live Website](https://clearsky-weather-sepia.vercel.app/)**
+
+---
+
+## 👨‍💻 Personal Developer Portfolio
+
+My personal developer portfolio showcasing my **software engineering journey, technical skills, projects, certifications, experience, and development work**.
+
+The portfolio is designed as a modern responsive website with a focus on clean UI, smooth interactions, and presenting my work professionally.
+
+### ✨ Features
+
+* 🎨 Modern dark developer interface
+* 📱 Fully responsive design
+* ⚡ Smooth animations & interactions
+* 👨‍💻 About me section
+* 🛠️ Skills & technologies
+* 🚀 Featured projects
+* 💼 Experience section
+* 🏆 Certifications
+* 📄 Downloadable resume
+* 🔗 GitHub & LinkedIn integration
+* 📱 Mobile-friendly navigation
+* 🔎 SEO optimized structure
+
+### 🛠️ Built With
+
+**HTML5 • CSS3 • Vanilla JavaScript • Vercel**
+
+🔗 **[View Repository](https://github.com/SaqibAnwar56/SaqibAnwar-Portfolio)**
+🌐 **[Visit Portfolio](https://saqib-anwar-portfolio.vercel.app/)**
+
 ## 🐍 Python Masterpiece Journey
 
 A structured Python learning repository documenting my journey from **Python fundamentals toward practical programming and advanced development**.
