@@ -141,7 +141,7 @@ A free online Quran platform designed for **Quran reading, recitation and daily 
 **HTML5 • CSS3 • Vanilla JavaScript • AlQuran Cloud API • AlAdhan API**
 
 🔗 **[View Repository](https://github.com/SaqibAnwar56/Noor-ul-Quran)**
-🌐 **[Visit Live Website](https://noor-ul-quran.infinityfreeapp.com/)**
+🌐 **[Visit Live Website](https://noor-ul-quran-nine.vercel.app/)**
 
 ---
 
