@@ -1,418 +1,253 @@
+<!-- ===================== PROFILE HEADER ===================== -->
+
+<div align="center">
 
 # 👋 Hi, I'm Saqib Anwar
 
-### 💻 Software Engineering Student | Web Developer | Python Developer
+### Software Engineering Student · Full-Stack Web Developer · Aspiring Software Engineer
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Web+Developer;Python+Developer;DSA+%26+Problem+Solving;Building+Real-World+Projects;Always+Learning+%F0%9F%9A%80" alt="Typing SVG"/>
-</p>
-
-<p align="center">
+<p>
+  <a href="https://saqib-anwar-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_Portfolio-Visit%20Website-7C3AED?style=for-the-badge" alt="Portfolio"/>
+  </a>
   <a href="https://github.com/SaqibAnwar56">
-    <img src="https://img.shields.io/badge/GitHub-SaqibAnwar56-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-SaqibAnwar56-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
-  <a href="https://www.linkedin.com/in/saqib-anwar-673097351/">
-    <img src="https://img.shields.io/badge/LinkedIn-Saqib%20Anwar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/saqib-anwar-dev">
+    <img src="https://img.shields.io/badge/LinkedIn-Saqib%20Anwar-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
 </p>
 
-> **Building. Learning. Solving. Improving. 🚀**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=760&lines=BE+Software+Engineering+Student+at+MUET;Building+Full-Stack+Web+Applications;Java+%7C+C%2B%2B+%7C+Python+%7C+JavaScript;Learning+ by+Building+Real-World+Projects" alt="Typing introduction"/>
 
-I'm **Saqib Anwar**, a Software Engineering student from **Jamshoro, Pakistan**, passionate about software development, web technologies, Python, problem solving, and building practical applications.
+**Build · Learn · Solve · Improve 🚀**
 
-I enjoy turning programming concepts into real-world projects and continuously improving my skills through experimentation, practice, and hands-on development.
-
----
-
-# 🚀 About Me
-
-* 🎓 Software Engineering Student
-* 💻 Interested in **Full-Stack Development & Software Engineering**
-* 🐍 Currently strengthening my **Python** skills
-* 🌐 Building **Web Applications & Software Projects**
-* 🧠 Practicing **Data Structures, Algorithms & Problem Solving**
-* ☕ Learning **Java, OOP & Software Design**
-* 🗄️ Working with **SQL & NoSQL Databases**
-* 🔧 Using Git and GitHub for version control and project development
-* 🤝 Open to **Internships, Collaboration, Open Source & Interesting Projects**
-* 🎯 Goal: Become a **strong Full-Stack / Software Engineer**
-* ⚡ Philosophy: **Learn → Build → Break → Fix → Improve**
+</div>
 
 ---
 
-# 🛠️ Tech Stack
+## 👨‍💻 About Me
 
-## 👨‍💻 Programming Languages
+I'm **Saqib Anwar**, a BE Software Engineering student at **Mehran University of Engineering and Technology (MUET), Jamshoro, Pakistan**. I enjoy developing practical software, building responsive web applications, solving programming problems, and learning how complete systems work — from user interfaces to backend logic and databases.
 
+- 🎓 Pursuing **BE Software Engineering** at MUET, Jamshoro.
+- 🌐 Building frontend and full-stack web applications.
+- 💻 Working with **Java, C++, Python, JavaScript, PHP, and SQL**.
+- 🧠 Practicing **Object-Oriented Programming, Data Structures & Algorithms**, and problem solving.
+- 🤖 Contributed as a **Data Curator to the SindhuGPT ASR Initiative** through the Business Incubation Center at MUET.
+- 🏦 Completed a **Summer 2026 internship at Khushhali Microfinance Bank, Jacobabad**.
+- 🤝 Led student teams on academic software projects and collaborated on practical builds.
+- 🎯 Interested in software engineering opportunities, internships, collaboration, and continuous learning.
+
+> I believe the best way to learn software engineering is to keep building, testing, fixing, and improving real projects.
+
+---
+
+## 🛠️ Technologies & Tools
+
+### Programming Languages
 <p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://skillicons.dev/icons?i=java,cpp,python,js,php" alt="Java, C++, Python, JavaScript and PHP"/>
 </p>
 
-## 🌐 Web Development
-
+### Web Development
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,express" alt="HTML, CSS, JavaScript, React, Vite, Node.js and Express"/>
 </p>
 
-## 🗄️ Databases
-
+### Databases
 <p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle"/>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" alt="MySQL, MongoDB and SQLite"/>
 </p>
 
-## 📊 Python & Data
-
+### Tools & Platforms
 <p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,render,linux" alt="Git, GitHub, VS Code, Vercel, Render and Linux"/>
 </p>
 
-## 🔧 Tools & Platforms
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab"/>
-</p>
-
----
-
-# 🚀 Featured Projects
-
-## 🏙️ Jacobabad City Guide
-
-A modern community website created to give **Jacobabad, Sindh, Pakistan** a digital presence.
-
-The project combines local history, places to visit, photography, an interactive map, video content, and local news into one responsive web experience.
-
-### ✨ Features
-
-* 🏛️ Jacobabad history timeline
-* 📍 Places to visit
-* 🗺️ Interactive Google Map
-* 🖼️ Photo gallery with lightbox
-* 🎬 City video tour
-* 📰 Local newspaper links
-* 🔍 Smart location search
-* ✉️ Working contact form
-* 🌗 Light / Dark mode
-* 📱 Fully responsive design
-* 🔎 SEO-ready structure
-* 🚀 Deployed on Vercel
-
-### 🛠️ Built With
-
-**HTML5 • CSS3 • Vanilla JavaScript • Vercel**
-
-🔗 **[View Repository](https://github.com/SaqibAnwar56/Jacobabad)**
-🌐 **[Visit Live Website](https://jacobabad.vercel.app/)**
+### Computer Science Foundations
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms (DSA)
+- Database Management
+- REST API integration
+- Software design and development
+- Problem solving and debugging
 
 ---
 
-## 📖 Noor-ul-Quran
+## 🚀 Featured Projects
 
-A free online Quran platform designed for **Quran reading, recitation and daily remembrance**.
+A selection of my academic, personal, and full-stack projects. Visit my portfolio for the project showcase and additional details.
 
-### ✨ Features
+### 🛍️ [SaqibKart — MERN E-Commerce Platform](https://github.com/SaqibAnwar56/saqibkart-ecommerce)
+**React · Vite · Node.js · Express · MongoDB**
 
-* 📗 All **114 Surahs**
-* 📘 All **30 Paras / Juz**
-* 🌍 Arabic text & English translation
-* 🎧 Verse-by-verse audio recitation
-* 🤲 Durood Paak
-* 🛡️ Ayat-ul-Kursi
-* 🕋 Four Quls
-* ✨ 99 Names of Allah
-* 📿 Tasbih counter
-* 🔖 Verse & Dua bookmarks
-* 🌗 Light / Dark mode
-* 📱 Fully responsive design
-* 🔎 SEO-ready
+A full-stack shopping platform with a customer storefront and admin dashboard.
 
-### 🛠️ Built With
+- Product browsing, product details, shopping cart, authentication, checkout, and order history.
+- Admin tools for products, customers, orders, payment-reference verification, and review moderation.
+- Deployed on Render with MongoDB Atlas.
 
-**HTML5 • CSS3 • Vanilla JavaScript • AlQuran Cloud API • AlAdhan API**
+[Live Website](https://ecommercesaqibkart.onrender.com/)
 
-🔗 **[View Repository](https://github.com/SaqibAnwar56/Noor-ul-Quran)**
-🌐 **[Visit Live Website](https://noor-ul-quran-nine.vercel.app/)**
+### 🏙️ [Jacobabad City Guide](https://github.com/SaqibAnwar56/Jacobabad)
+**HTML · CSS · Vanilla JavaScript · Vercel**
 
----
+A community website created to give Jacobabad a useful digital presence.
 
-## 📋 OBR Queue Management System
+- City history, places to visit, photo gallery, and video tour.
+- Interactive map, location search, local news links, and contact form.
+- Responsive interface with light and dark themes.
 
-A PHP-based **Queue Management System** designed to solve a real-world organizational problem through software.
+[Live Website](https://jacobabad.vercel.app/)
 
-The project focuses on making queue handling more organized, reducing manual work, and improving the overall workflow.
+### 📖 [Noor-ul-Quran](https://github.com/SaqibAnwar56/Noor-ul-Quran)
+**HTML · CSS · JavaScript · AlQuran Cloud API · AlAdhan API**
 
-### 🎯 Project Focus
+A free Quran reading and remembrance platform.
 
-* 📋 Queue management
-* 👥 Organized customer handling
-* 🔢 Queue/order tracking
-* ⚙️ Practical software workflow
-* 🌐 Web-based implementation
+- Browse all 114 Surahs and 30 Paras/Juz.
+- Arabic text, English translation, and audio recitation.
+- Durood Paak, Ayat-ul-Kursi, Four Quls, 99 Names of Allah, and Tasbih counter.
+- Responsive design and light/dark themes.
 
-### 🛠️ Built With
+[Live Website](https://noor-ul-quran-nine.vercel.app/)
 
-**PHP • HTML • CSS • JavaScript**
+### 📋 [OBR Queue Management System](https://github.com/SaqibAnwar56/OBR_QUEUE-MANAGEMENT-SYSTEM)
+**PHP · MySQL · HTML · CSS · JavaScript**
 
-🔗 **[View Repository](https://github.com/SaqibAnwar56/OBR_QUEUE-MANAGEMENT-SYSTEM)**
-🌐 **[Visit Live Website](https://obr-queue-management.infinityfreeapp.com/OBR_QMS/customer/index.php)**
+A web-based restaurant queue and customer management system.
 
+- Separate customer and administrator portals.
+- Queue token requests and queue-status tracking.
+- Menu and order workflows, customer feedback, notifications, and admin reporting.
+- PHP backend with a MySQL database.
 
----
+[Customer Portal](https://obr-queue-management.infinityfreeapp.com/OBR_QMS/customer/index.php) · [Admin Portal](https://obr-queue-management.infinityfreeapp.com/OBR_QMS/admin/login.php)
 
-## 🌌 ClearSky — Live Weather Forecast
+### 🌦️ [ClearSky Weather](https://github.com/SaqibAnwar56/clearsky-weather)
+**HTML · CSS · JavaScript · Open-Meteo · Chart.js · Leaflet**
 
-A modern **real-time weather application** built to turn weather data into a beautiful and immersive experience.
+A responsive weather dashboard that presents live weather information.
 
-ClearSky combines live weather information, real city photography, local timezone clocks, forecasts, air quality, interactive maps, charts, and smart location detection in a responsive glassmorphism interface.
+- Current conditions, hourly updates, and 7-day forecasts.
+- City search, location detection, air quality, UV, and local time.
+- Interactive map, weather charts, saved cities, and dark/light themes.
+- Progressive Web App and offline app-shell support.
 
-### ✨ Features
+[Live Website](https://clearsky-weather-sepia.vercel.app/)
 
-* 📍 Automatic current location detection
-* 🔎 Smart city & country search
-* 🏛️ Country → capital weather search
-* 🌡️ Current temperature & feels-like temperature
-* 🌬️ Wind speed, gusts & direction
-* 💧 Humidity & dew point
-* ☁️ Cloud cover & visibility
-* ☀️ UV index & air quality
-* 🌅 Sunrise / sunset information
-* 🌙 Moon phase
-* 🕐 Real local timezone clock
-* 🏙️ Real city photo backgrounds
-* 📊 Hourly temperature chart
-* 📈 7-day weather trend
-* 🗺️ Interactive Leaflet map
-* ⭐ Favorite & recent cities
-* 🌬️ km/h ↔ mph toggle
-* 🖼️ Downloadable weather card
-* 🖨️ Print-friendly forecast
-* 🎙️ Voice search
-* 🌓 Dark / Light theme
-* 📱 Fully responsive
-* 📲 PWA support
-* 📴 Offline app-shell support
-* ⚡ Graceful API error handling
+### 🏫 [CampusCare — Campus Maintenance System](https://github.com/SaqibAnwar56/CampusCare)
+**Python · Flask · SQLAlchemy · Bootstrap · SQLite**
 
-### 🛠️ Built With
+A campus service and maintenance management application.
 
-**HTML5 • CSS3 • Vanilla JavaScript • Open-Meteo API • Chart.js • Leaflet • OpenStreetMap • Wikipedia API • BigDataCloud API • PWA**
+- Students and faculty can report maintenance issues.
+- Staff can manage assigned tasks; administrators can assign and monitor requests.
+- Role-based workflows, priority escalation, audit logging, and security controls.
+- Includes an automated test suite.
 
-🔗 **[View Repository](https://github.com/SaqibAnwar56/ClearSky)**
-🌐 **[Visit Live Website](https://clearsky-weather-sepia.vercel.app/)**
+### 🧠 [DSA Masterpiece Journey](https://github.com/SaqibAnwar56/DSA-Masterpiece-Journey)
+**C++ · Data Structures & Algorithms**
+
+A learning and practice repository covering arrays, linked lists, stacks, queues, trees, graphs, searching, sorting, recursion, and other problem-solving topics.
+
+### 🐍 [Python Masterpiece Journey](https://github.com/SaqibAnwar56/PYTHON_MASTERPIECE_JOURNEY-BY-SAQIB-ANWAR-)
+**Python**
+
+A structured Python learning repository with notes, practice sheets, exercises, and mini projects. Topics include modules, variables, data types, strings, lists, tuples, dictionaries, sets, and conditionals.
+
+### 🛒 [Amazon Clone — HTML & CSS](https://github.com/SaqibAnwar56/MYProjectAmazonClone-_Using-HTML-AND-CSS)
+**HTML5 · CSS3**
+
+A responsive Amazon-inspired storefront interface built to practice frontend structure, styling, and layout design.
+
+### ☕ [Refrigerator Management System](https://github.com/SaqibAnwar56/SecondSemester_Project_Oop)
+**Java · OOP**
+
+An academic project applying object-oriented programming concepts to a practical inventory and status-management scenario.
 
 ---
 
-## 👨‍💻 Personal Developer Portfolio
+## 💼 Experience & Contributions
 
-My personal developer portfolio showcasing my **software engineering journey, technical skills, projects, certifications, experience, and development work**.
+### Summer Intern — Khushhali Microfinance Bank
+**Jacobabad · Summer 2026**
 
-The portfolio is designed as a modern responsive website with a focus on clean UI, smooth interactions, and presenting my work professionally.
+- Gained exposure to financial institution operations, departmental workflows, and business processes.
+- Supported data entry and record-keeping with attention to accuracy, integrity, and confidentiality.
+- Observed opportunities where digital tools could improve manual workflows.
 
-### ✨ Features
+### Data Curator — SindhuGPT ASR Initiative
+**SindhuGPT (SMC-Private) Limited · Business Incubation Center, MUET · 2026**
 
-* 🎨 Modern dark developer interface
-* 📱 Fully responsive design
-* ⚡ Smooth animations & interactions
-* 👨‍💻 About me section
-* 🛠️ Skills & technologies
-* 🚀 Featured projects
-* 💼 Experience section
-* 🏆 Certifications
-* 📄 Downloadable resume
-* 🔗 GitHub & LinkedIn integration
-* 📱 Mobile-friendly navigation
-* 🔎 SEO optimized structure
+- Contributed to speech-data curation for Sindhi automatic speech recognition.
+- Helped collect, clean, structure, and annotate audio-text datasets.
+- Focused on data quality and culturally representative language data.
 
-### 🛠️ Built With
-
-**HTML5 • CSS3 • Vanilla JavaScript • Vercel**
-
-🔗 **[View Repository](https://github.com/SaqibAnwar56/SaqibAnwar-Portfolio)**
-🌐 **[Visit Portfolio](https://saqib-anwar-portfolio.vercel.app/)**
-
-## 🐍 Python Masterpiece Journey
-
-A structured Python learning repository documenting my journey from **Python fundamentals toward practical programming and advanced development**.
-
-The repository is built around consistent learning, practice sheets, coding exercises, and mini projects.
-
-### 📚 Current Progress
-
-* ✅ 6 Chapters Completed
-* ✅ 6 Practice Sheets Completed
-* ✅ 3 Mini Projects Built
-* 🎯 Building strong Python fundamentals
-
-### 🧠 Topics
-
-* Python Modules & pip
-* Variables & Data Types
-* Strings
-* Lists & Tuples
-* Dictionaries & Sets
-* Conditional Statements
-* Problem Solving
-* Mini Projects
-
-🔗 **[View Repository](https://github.com/SaqibAnwar56/PYTHON_MASTERPIECE_JOURNEY-BY-SAQIB-ANWAR-)**
+### Academic Team Leadership
+- Led teams of 4–6 students on academic software projects.
+- Coordinated task distribution, collaboration, and project delivery.
 
 ---
 
-## 🧠 DSA Masterpiece Journey
+## 🎓 Education
 
-A dedicated repository documenting my journey through **Data Structures & Algorithms**, algorithmic thinking, coding practice, and problem solving.
+**BE Software Engineering**  
+Mehran University of Engineering and Technology (MUET), Jamshoro  
+Currently pursuing
 
-### 📚 Topics
-
-* 📦 Arrays & Strings
-* 🔗 Linked Lists
-* 📚 Stacks & Queues
-* 🌳 Trees & BST
-* 🕸️ Graphs
-* 🔍 Searching Algorithms
-* 🔃 Sorting Algorithms
-* 🔁 Recursion & Backtracking
-* 🧮 Dynamic Programming
-* #️⃣ Hashing
-* 🪟 Sliding Window
-* 🎯 Greedy Algorithms
-* 💻 Coding Challenges & Practice
-
-🔗 **[View Repository](https://github.com/SaqibAnwar56/DSA-Masterpiece-Journey)**
+**Intermediate — FSc Pre-Engineering**  
+Govt Boys High School, Jacobabad · 2024 · A1 Grade
 
 ---
 
-# 🧠 My Learning Journey
+## 📜 Certifications
 
-```text
-Programming Fundamentals
-          ↓
-       C / C++
-          ↓
-      Java & OOP
-          ↓
-       DSA
-          ↓
-       Python
-          ↓
-   Web Development
-          ↓
-Databases & Backend
-          ↓
- Real-World Projects
-          ↓
- Full-Stack Engineering 🚀
-```
+- Introduction to Networking and Cloud Computing — Microsoft / Coursera (2026)
+- Software Architecture — University of Alberta / Coursera (2026)
+- Google AI Essentials — Google / Coursera (2025)
+- Google Prompting Essentials — Google / Coursera (2025)
+
+Certificate images are available in the [portfolio repository](https://github.com/SaqibAnwar56/SaqibAnwar-Portfolio).
 
 ---
 
-# 📚 Currently Learning
+## 📊 GitHub Overview
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-Advanced%20Concepts-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/DSA-Problem%20Solving-FF6F00?style=for-the-badge" alt="DSA"/>
-  <img src="https://img.shields.io/badge/Web-Full--Stack-1572B6?style=for-the-badge" alt="Full Stack"/>
-  <img src="https://img.shields.io/badge/Software-Engineering-6C63FF?style=for-the-badge" alt="Software Engineering"/>
-</p>
+<div align="center">
 
-I'm continuously working on improving my:
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SaqibAnwar56&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Saqib's GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaqibAnwar56&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
 
-* 🧠 Problem-solving ability
-* 🐍 Python programming
-* 🌐 Web development
-* 🗄️ Database knowledge
-* 🏗️ Software engineering practices
-* 📚 Data structures & algorithms
-* 🚀 Real-world project development
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SaqibAnwar56&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity"/>
+
+</div>
 
 ---
 
-# 📊 GitHub Statistics
+## 🌐 Portfolio & Contact
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=SaqibAnwar56&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Saqib's GitHub Statistics"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SaqibAnwar56&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
+**Explore my work and connect with me.**
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://saqib-anwar-portfolio.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/SaqibAnwar56)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/saqib-anwar-dev)
 
-# 🏆 GitHub Achievements
-
-<p align="center">
-
-⭐ Building consistently  
-💻 Contributing to open-source projects  
-🚀 Creating real-world applications  
-📚 Continuously learning and improving  
-
-</p>
-
-# 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SaqibAnwar56&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph"/>
-</p>
+</div>
 
 ---
 
-# 🤝 Let's Connect
+<div align="center">
 
-<p align="center">
+### 💡 Build with purpose. Learn continuously. Improve every day.
 
-<a href="https://github.com/SaqibAnwar56">
-  <img src="https://img.shields.io/badge/GitHub-SaqibAnwar56-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+⭐ If you find my projects useful, feel free to explore the repositories and leave a star.
 
-<a href="https://www.linkedin.com/in/saqib-anwar-673097351/">
-  <img src="https://img.shields.io/badge/LinkedIn-Saqib%20Anwar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=SaqibAnwar56&style=for-the-badge&color=blue" alt="Profile views"/>
 
-</p>
+**Thanks for visiting my GitHub profile! 👋**
 
----
-
-# 💭 Developer Mindset
-
-> **"Don't just learn to code. Learn to build."**
-
-Every repository is a step forward.
-
-Every bug is a lesson.
-
-Every project is an opportunity to improve.
-
-Every line of code brings me closer to becoming the engineer I want to be. 🚀
-
----
-
-<p align="center">
-
-### ⭐ If you find something useful in my repositories, consider giving them a star!
-
-**Thanks for visiting my profile! 👋**
-
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SaqibAnwar56&style=for-the-badge&color=blue" alt="Profile Views"/>
-</p>
-
-<!--
-Keep learning.
-Keep building.
-Keep improving.
-Keep shipping. 🚀
--->
+</div>
